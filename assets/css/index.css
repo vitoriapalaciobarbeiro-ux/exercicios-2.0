@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+
+
+header{
+    height: 90px;
+    width: width;
+    background-color: #0904F6;
+}
+h3{
+    text-align: center;
+    padding-top: 30px;
+}
+section{
+    margin-top: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 70px;
+}
+img{
+    height: 400px;
+}
